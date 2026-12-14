@@ -1,0 +1,49 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+
+# Node.js
+node_modules/
+dist/
+coverage/
+
+# Credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.secret
+secrets/
+
+# Tutor generated environment
+config.yml
+env/
+data/
+
+# Database and backups
+backups/
+*.sql
+*.sql.gz
+*.archive
+*.archive.gz
+
+# Runtime logs
+*.log
+logs/
+
+# Local diagnostic reports
+reports/*
+!reports/README.md
+
+# Build artifacts
+*.tar
+*.tar.gz
+*.zip
+
+# IDE
+.vscode/
+.idea/
+.DS_Store
